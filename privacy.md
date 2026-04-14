@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Privacy Policy — Telestrator
+permalink: /privacy
 ---
 
 # Telestrator Privacy Policy

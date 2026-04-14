@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Support — Telestrator
+permalink: /support
 ---
 
 # Telestrator Support
