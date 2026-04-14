@@ -48,4 +48,4 @@ You can deny photo library or local network permissions, but some features may n
 
 ## Contact
 
-For support or privacy questions, email [federicofavretto@icloud.com](mailto:federicofavretto@icloud.com).
+For support or privacy questions, email [federico@federicofavretto.co.uk](mailto:federico@federicofavretto.co.uk).

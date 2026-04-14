@@ -41,4 +41,4 @@ Telestrator is an iPad-based broadcast telestration tool that serves a live brow
 
 ## Contact
 
-For support, email [federicofavretto@icloud.com](mailto:federicofavretto@icloud.com).
+For support, email [federico@federicofavretto.co.uk](mailto:federico@federicofavretto.co.uk).
